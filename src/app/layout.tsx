@@ -9,7 +9,7 @@ export const metadata:Metadata={
  title:"VERSHNYK | Handwerker in Memmingen – Montage, Trockenbau, Garten",
  description:"Handwerker aus Memmingen: Küchen- und Möbelmontage, Zaunmontage, Trockenbau, Spachteln, Renovierung und Gartenarbeiten im Allgäu. 48 € netto pro Stunde.",
  alternates:{canonical:"/"},
- openGraph:{type:"website",locale:"de_DE",siteName:"VERSHNYK",url:baseUrl,title:"VERSHNYK | Handwerk & Montage in Memmingen",description:"Küchen- und Möbelmontage, Zaunmontage, Trockenbau, Renovierung und Gartenarbeiten im Allgäu."}
+ openGraph:{type:"website",locale:"de_DE",siteName:"VERSHNYK",title:"VERSHNYK | Handwerk & Montage in Memmingen",description:"Küchen- und Möbelmontage, Zaunmontage, Trockenbau, Renovierung und Gartenarbeiten im Allgäu."}
 };
 const jsonLd={
  "@context":"https://schema.org",
@@ -17,7 +17,7 @@ const jsonLd={
  "@id":baseUrl+"/#business",
  name:"VERSHNYK Handwerk & Montage",
  url:baseUrl,
- image:baseUrl+"/opengraph-image",
+ image:baseUrl+"/images/zaun/Anthrazit-Metallzaun.jpg",
  telephone:"+491627586510",
  priceRange:"48 € netto pro Stunde",
  address:{"@type":"PostalAddress",postalCode:"87700",addressLocality:"Memmingen",addressRegion:"Bayern",addressCountry:"DE"},
