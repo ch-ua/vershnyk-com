@@ -2,6 +2,7 @@ import SiteHeader from "@/app/components/SiteHeader";
 import ServiceCategoryNav from "@/app/components/ServiceCategoryNav";
 import ContactStrip from "@/app/components/ContactStrip";
 
+export const metadata={title:"Einsatzgebiet: Memmingen, Allgäu, Ulm, Kempten | VERSHNYK",description:"Handwerker aus Memmingen im Einsatz in Bayern und Baden-Württemberg: Allgäu, Ulm, Kempten, Biberach, Ravensburg. Anfahrt 1,30 € pro km.",alternates:{canonical:"/einsatzgebiet"}};
 export default function Einsatzgebiet(){
  return <main className="servicePage areaPage">
   <SiteHeader/>
