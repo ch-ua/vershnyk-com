@@ -20,8 +20,8 @@ const jsonLd={
  image:baseUrl+"/images/zaun/Anthrazit-Metallzaun.jpg",
  telephone:"+491627586510",
  priceRange:"48 € netto pro Stunde",
- address:{"@type":"PostalAddress",postalCode:"87700",addressLocality:"Memmingen",addressRegion:"Bayern",addressCountry:"DE"},
- areaServed:{"@type":"GeoCircle",geoMidpoint:{"@type":"GeoCoordinates",latitude:47.9831,longitude:10.1869},geoRadius:120000},
+ address:{"@type":"PostalAddress",streetAddress:"Neue Priel 22",postalCode:"87700",addressLocality:"Memmingen",addressRegion:"Bayern",addressCountry:"DE"},
+ areaServed:{"@type":"GeoCircle",geoMidpoint:{"@type":"GeoCoordinates",latitude:47.9831,longitude:10.1869},geoRadius:200000},
  sameAs:["https://www.instagram.com/vershnyk_com","https://youtube.com/@vershnyk_com"],
  hasOfferCatalog:{"@type":"OfferCatalog",name:"Leistungen",itemListElement:["Küchenmontage","Möbelmontage","Zaunmontage","Trockenbau","Spachtelarbeiten und Renovierung","Gartenpflege","Gartenbau"].map(n=>({"@type":"Offer",itemOffered:{"@type":"Service",name:n}}))}
 };

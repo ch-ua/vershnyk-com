@@ -1184,3 +1184,9 @@ body footer:not(.globalSiteFooter){display:none!important}
 .cookieDecline{background:#ece3cf;color:#073e31}
 .cookieSettingsLink{background:none;border:0;padding:0;color:inherit;font:inherit;cursor:pointer;text-decoration:underline}
 @media(max-width:700px){.cookieBanner{flex-direction:column;align-items:stretch}.cookieActions button{flex:1}}
+
+.serviceAbout{padding:60px 8%;background:#fffaf0;display:grid;gap:42px}
+.serviceAbout article{max-width:900px}
+.serviceAbout h2{font-size:clamp(22px,4vw,32px);margin:0 0 16px;line-height:1.15}
+.serviceAbout p{line-height:1.75;margin:0 0 14px;font-size:16px}
+.serviceAbout .aboutLink{display:inline-block;margin-top:6px;font-weight:700;color:#0c6b43}
