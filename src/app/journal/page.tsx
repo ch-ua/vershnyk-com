@@ -12,7 +12,7 @@ export default function JournalIndex(){
  const [first,...rest]=articles;
  return <main className="servicePage journalPage">
   <SiteHeader/>
-  <section className="areaHero journalHero"><div><p className="hand">Aus der Werkstatt</p><h1>JOURNAL.</h1><p className="areaLead">Praxiswissen aus meinen Projekten rund um Memmingen: Montage, Renovierung, Trockenbau und Garten – ehrlich erklärt, damit Sie Ihr Vorhaben besser planen können.</p></div></section>
+  <section className="calendarHero"><p className="hand">Aus der Werkstatt</p><h1>JOURNAL.</h1><p>Praxiswissen aus meinen Projekten rund um Memmingen: Montage, Renovierung, Trockenbau und Garten – ehrlich erklärt, damit Sie Ihr Vorhaben besser planen können.</p></section>
   <section className="journalList">
    {first?<a className="journalFeatured" href={"/journal/"+first.slug}>
     <div className="journalCardImage" style={{backgroundImage:`url("${first.image}")`}} role="img" aria-label={first.imageAlt}/>
