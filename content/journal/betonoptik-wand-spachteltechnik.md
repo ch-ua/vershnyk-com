@@ -33,6 +33,14 @@ Die schönste Spachteltechnik sieht nur so gut aus wie der Untergrund darunter. 
 
 Auf Gipskarton oder frisch verputzten Wänden lässt sich Betonoptik besonders gut umsetzen. Alte Tapeten müssen in der Regel vorher entfernt werden.
 
+## Beispiel: Betonoptik im Bad
+
+So sieht es in der Praxis aus: In diesem Bad wurden die Wände nach der Abdichtung in Betonoptik gespachtelt. Erst danach kamen Wand-WC und Armaturen.
+
+![Spachtelmasse wird Schicht für Schicht aufgetragen](/images/journal/betonoptik/betonoptik-bad-spachteln.jpg)
+![Wände in Betonoptik, vorbereitet für die Sanitärmontage](/images/journal/betonoptik/betonoptik-bad-wand.jpg)
+![Fertige Wandfläche mit Wand-WC](/images/journal/betonoptik/betonoptik-bad-fertig.jpg)
+
 ## Hell, dunkel, glatt oder rau?
 
 Betonoptik ist nicht gleich Betonoptik. Von hellem Zementgrau mit feinen Wolken bis zu einer dunkleren, raueren Industrie-Optik ist vieles möglich. Ich empfehle, vorab eine kleine Musterfläche anzulegen oder Fotos von Referenzen anzuschauen – so wissen Sie genau, was Sie bekommen.

@@ -30,6 +30,10 @@ Ich montiere Küchen von IKEA genauso wie von Schüller, Nobilia und anderen Her
 5. Einbaugeräte einsetzen und Fronten, Schubladen und Griffe einstellen
 6. Sockelblenden, Abschlussleisten und Endkontrolle
 
+![Lieferung im Raum: Korpusse und Pakete vor dem Aufbau](/images/journal/kuechenmontage/kueche-lieferung.jpg)
+![Unterschränke stehen, ausgerichtet mit dem Kreuzlinienlaser](/images/journal/kuechenmontage/kueche-korpusse-ausrichten.jpg)
+![Arbeitsplatte montiert, Spüle und Kochfeld eingesetzt](/images/journal/kuechenmontage/kueche-arbeitsplatte.jpg)
+
 Gerade bei der Arbeitsplatte entscheidet sich, ob eine Küche hochwertig wirkt: saubere Schnitte, dichte Fugen an der Wand und gut versiegelte Ausschnitte, damit kein Wasser ins Holz zieht.
 
 ## Wie lange dauert eine Küchenmontage?

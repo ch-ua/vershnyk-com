@@ -57,7 +57,7 @@ function inline(s:string){
   .replace(/\[([^\]]+)\]\(([^)\s]+)\)/g,(_,t,u)=>{const ext=/^https?:/.test(u);return `<a href="${u}"${ext?' target="_blank" rel="noopener"':""}>${t}</a>`;});
 }
 
-/* Minimal Markdown: ## / ### headings, paragraphs, - and 1. lists, > quotes, **bold**, *italic*, [links](url). */
+/* Minimal Markdown: ![Bildunterschrift](/pfad.jpg) lines (several in a row = gallery), ## / ### headings, paragraphs, - and 1. lists, > quotes, **bold**, *italic*, [links](url). */
 export function markdownToHtml(md:string){
  const out:string[]=[];
  const blocks=md.replace(/\r/g,"").split(/\n{2,}/);
@@ -65,7 +65,12 @@ export function markdownToHtml(md:string){
   const block=b.trim();
   if(!block) continue;
   const lines=block.split("\n");
-  if(/^###\s/.test(block)) out.push(`<h3>${inline(block.replace(/^###\s+/,""))}</h3>`);
+  const img=/^!\[([^\]]*)\]\(([^)\s]+)\)$/;
+  if(lines.every(l=>img.test(l.trim()))){
+   const figs=lines.map(l=>{const [,alt,src]=l.trim().match(img)!;return `<figure><img src="${esc(src)}" alt="${esc(alt)}" loading="lazy"/>${alt?`<figcaption>${esc(alt)}</figcaption>`:""}</figure>`;});
+   out.push(`<div class="journalGallery journalGallery${Math.min(figs.length,3)}">${figs.join("")}</div>`);
+  }
+  else if(/^###\s/.test(block)) out.push(`<h3>${inline(block.replace(/^###\s+/,""))}</h3>`);
   else if(/^##\s/.test(block)) out.push(`<h2>${inline(block.replace(/^##\s+/,""))}</h2>`);
   else if(lines.every(l=>/^[-*]\s/.test(l))) out.push("<ul>"+lines.map(l=>`<li>${inline(l.replace(/^[-*]\s+/,""))}</li>`).join("")+"</ul>");
   else if(lines.every(l=>/^\d+\.\s/.test(l))) out.push("<ol>"+lines.map(l=>`<li>${inline(l.replace(/^\d+\.\s+/,""))}</li>`).join("")+"</ol>");
