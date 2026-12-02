@@ -4,6 +4,7 @@ export default function SiteFooter(){
   <div className="globalFooterBrand"><strong>VERSHNYK</strong><small>HANDWERK &amp; MONTAGE</small></div>
   <p>IDEEN. MONTAGE. ERGEBNISSE.</p>
   <nav aria-label="Rechtliche Informationen">
+   <a href="/journal">Journal</a>
    <a href="/impressum">Impressum</a>
    <a href="/datenschutz">Datenschutz</a>
    <a href="/agb">AGB</a>
