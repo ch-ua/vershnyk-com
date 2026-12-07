@@ -29,10 +29,20 @@ Für die meisten Gewächshäuser im Garten setze ich auf ein Streifenfundament a
 1. **Abstecken:** Die Außenmaße des Gewächshauses werden mit Schnur abgesteckt. Diagonalen messen, damit der Rahmen wirklich rechtwinklig wird.
 2. **Graben:** Der Graben für die Steine wird ausgehoben und der Untergrund verdichtet.
 3. **Schalsteine setzen:** Die Steine werden nach Schnur gesetzt und mit der Wasserwaage ausgerichtet. Hier entscheidet sich, ob das Gewächshaus später gerade steht.
-4. **Mit Beton füllen:** Die Hohlkammern werden mit Beton verfüllt. So entsteht ein durchgehender, stabiler Ring.
+4. **Bewehren und mit Beton füllen:** In die Steine kommt Bewehrungsstahl, danach werden die Hohlkammern mit Beton verfüllt. So entsteht ein durchgehender, stabiler Ring.
 5. **Dämmen:** Eine Dämmung am Fundament hält im Frühjahr und Herbst mehr Wärme im Inneren.
 6. **Innenfläche aufbauen:** Innen kommt ein Vlies gegen Unkraut, darauf eine Schicht Schotter als Tragschicht und Drainage.
 7. **Platten verlegen:** Zum Schluss werden die Bodenplatten verlegt – sauber im Gefälle und auf einer Höhe mit dem Fundament.
+
+So sieht das in der Praxis aus – vom Graben bis zum fertigen Betonrahmen:
+
+![Graben für das Streifenfundament, ausgehoben entlang der Schnur](/images/journal/gewaechshaus/gewaechshaus-graben.jpg)
+![Schalsteine im Graben gesetzt](/images/journal/gewaechshaus/gewaechshaus-schalsteine-gesetzt.jpg)
+![Bewehrungsstahl in den Schalsteinen, ausgerichtet nach Schnur](/images/journal/gewaechshaus/gewaechshaus-bewehrung.jpg)
+
+![Fertiger Fundamentrahmen aus Beton](/images/journal/gewaechshaus/gewaechshaus-fundamentrahmen.jpg)
+![Kontrolle mit der Wasserwaage](/images/journal/gewaechshaus/gewaechshaus-wasserwaage.jpg)
+![Schalstein mit Betonfüllung](/images/journal/gewaechshaus/gewaechshaus-betonfuellung.jpg)
 
 ## Der Plattenstreifen außen: das unterschätzte Detail
 
