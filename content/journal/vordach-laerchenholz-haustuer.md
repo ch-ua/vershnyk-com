@@ -16,6 +16,9 @@ Lärche ist eines der robustesten heimischen Nadelhölzer für den Außenbereich
 ![Lärchenbalken werden bearbeitet und für die Verbindung vorbereitet](/images/gatren-b/vershnyk_woodworking_optimized.jpg)
 ![Bohren der Lärchenbalken für die Montage](/images/gatren-b/vershnyk_timber_drilling_optimized.jpg)
 
+![Sägeraues Lärchenholz, geliefert für das Vordach](/images/journal/vordach/laerchenholz-material.jpg)
+![Pfosten und Pfetten stehen, die Konstruktion ist im Aufbau](/images/journal/vordach/vordach-rohbau.jpg)
+
 ## Schritt 1: Holz vorbereiten
 
 Ich arbeite mit sägerauem Lärchenholz. Zuerst werden die Balken gehobelt und auf Maß gebracht. Danach kommen Zuschnitte und Verbindungen: Hier entscheidet sich, ob das Vordach später sauber und stabil wirkt. Saubere Kanten und genaue Verbindungen sind bei einem Bauteil, das man direkt am Eingang sieht, besonders wichtig.
@@ -37,6 +40,11 @@ Steht das Gerüst aus Pfetten und Sparren, folgen die seitliche Verkleidung, die
 ## Schritt 5: Windbretter und Dachrinne
 
 Zum Schluss kommen die Windbretter an den Seiten und die Dachrinne. Die Windbretter schützen die Ziegelkante und geben dem Vordach einen sauberen Abschluss. Die Dachrinne sorgt dafür, dass das Wasser nicht direkt vor der Haustür herunterläuft – sondern gezielt abgeleitet wird.
+
+## Das Ergebnis
+
+![Fertiges Vordach mit Ziegeldach über der Haustür, Ansicht von vorne](/images/journal/vordach/vordach-fertig-vorne.jpg)
+![Fertiges Vordach aus Lärchenholz, seitliche Ansicht](/images/journal/vordach/vordach-fertig-seite.jpg)
 
 ## Worauf Sie bei der Planung achten sollten
 
