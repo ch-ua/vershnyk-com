@@ -38,6 +38,8 @@ Ich baue Kleiderschränke von IKEA, POCO und anderen Herstellern auf. Die häufi
 6. Türen, Schubladen und Inneneinrichtung einbauen
 7. Türen einstellen, bis alle Fugen gleichmäßig sind und alles leicht läuft
 
+![Montagematerial für einen PAX-Schrank: Akkuschrauber, Schraubendreher, Gummihammer, Kleinteile und Anleitung](/images/journal/kleiderschrank/pax-montage-werkzeug.jpg)
+
 ## Warum die Wandbefestigung wichtig ist
 
 Ein hoher Schrank kann kippen, wenn er nicht an der Wand befestigt ist – zum Beispiel, wenn Kinder an einer offenen Tür ziehen oder eine volle Schublade herausgezogen wird. Die Hersteller legen deshalb meist ein Kippschutz-Set bei. Die mitgelieferten Schrauben und Dübel passen aber nicht zu jeder Wand.
@@ -49,6 +51,9 @@ Vor Ort schaue ich mir an, ob es sich um Beton, Ziegel, Porenbeton oder eine Tro
 Der letzte Schritt entscheidet darüber, wie hochwertig ein Schrank am Ende wirkt. Bei Drehtüren lassen sich die Scharniere in drei Richtungen verstellen: seitlich, in der Höhe und in der Tiefe. Damit stelle ich die Türen so ein, dass die Fugen gleichmäßig sind und alle Türen in einer Flucht schließen.
 
 Bei Schwebetüren hängt viel davon ab, wie gerade der Schrank steht. Ein schiefer Boden lässt sich mit den Stellfüßen oder mit Unterlegkeilen ausgleichen. Danach werden die Laufrollen eingestellt, bis die Türen leicht laufen und sauber an der Seitenwand anliegen.
+
+![Fertiger PAX-Schrank mit dunklen Holzdekor-Türen und einer Spiegeltür im Schlafzimmer](/images/journal/kleiderschrank/pax-schrank-fertig.jpg)
+![Derselbe Schrank geöffnet: Fachböden, Kleiderstangen und Schuhauszug](/images/journal/kleiderschrank/pax-schrank-innen.jpg)
 
 > **Tipp:** Viele alte Häuser im Allgäu haben Böden, die nicht ganz eben sind. Ein Schrank, der nicht im Lot steht, verzieht sich mit der Zeit – Türen hängen dann schief oder schließen nicht mehr richtig. Deshalb richte ich jeden Schrank aus, bevor er an der Wand befestigt wird.
 
