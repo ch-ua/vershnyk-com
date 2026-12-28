@@ -54,6 +54,10 @@ Ich richte die Pfosten mit Schnur und Wasserwaage aus, damit die Zaunlinie gerad
 6. Tor einhängen, Bänder und Schloss einstellen, bis es leicht schließt
 7. Bei Bedarf Matten kürzen, Schnittkanten mit Zinkspray schützen, Abdeckkappen setzen
 
+![Material für die Pfosten: Säcke Beton-Estrich, Eimer, Rührwerk und Gießkanne](/images/journal/zaun/zaun-beton-material.jpg)
+![Pfosten und Matten gesetzt, mit Holzlatten abgestützt](/images/journal/zaun/zaun-pfosten-abgestuetzt.jpg)
+![Die Zaunlinie entsteht: Pfosten in einer Flucht, gestützt, bis der Beton fest ist](/images/journal/zaun/zaun-montage-zaunlinie.jpg)
+
 Wenn der Garten Gefälle hat, werden die Matten stufenweise versetzt. Das plane ich vorher mit ein, damit unten keine großen Lücken entstehen.
 
 ## Was kostet ein Doppelstabmattenzaun?
